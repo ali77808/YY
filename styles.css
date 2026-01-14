@@ -1,0 +1,18 @@
+/* ملف أنماط بسيط لتوسيط النص وتجميله */
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  background: #f6f8fa;
+}
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+main { text-align: center; }
+h1 {
+  font-size: 3rem;
+  color: #222;
+  margin: 0.5rem;
+}
